@@ -1,4 +1,4 @@
-name: "L01 - Infrastructure as Code with Terraform"
+name: "L01 - Terraform Fundamentals"
 
 env:
   GOOGLE_CREDENTIALS: "${{ secrets.GOOGLE_CREDENTIALS }}"
