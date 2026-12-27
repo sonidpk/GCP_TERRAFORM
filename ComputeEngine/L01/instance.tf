@@ -1,3 +1,7 @@
+provider "google" {
+  project = "qwiklabs-gcp-03-982094fd32d4"
+}
+
 resource "google_compute_instance" "default" {
   project      = "qwiklabs-gcp-03-982094fd32d4"
   zone         = "us-west1-b"
