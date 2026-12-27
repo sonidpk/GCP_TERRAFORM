@@ -18,9 +18,10 @@ terraform apply
 touch ../../.github/workflows/CE-L01.yml
 
 # Set Github environment variables and secrets
-gh secret set GOOGLE_CREDENTIALS --body $GOOGLE_CREDENTIALS --repo sonidpk/GCP_TERRAFORM
+printf %s $GOOGLE_CREDENTIALS | gh secret set --repo sonidpk/GCP_TERRAFORM GOOGLE_CREDENTIALS
 
 # Trigger the pipeline with git push
+cd ../..
 git add .
 git commit -m "L01 CI/CD commit"
 git push -u origin main

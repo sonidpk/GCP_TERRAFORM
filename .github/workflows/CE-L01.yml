@@ -25,14 +25,10 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-
       - name: Setup Terraform
         uses: hashicorp/setup-terraform@v4
-        with:
-          credentials_json: "${{ secrets.GOOGLE_CREDENTIALS }}"
       - name: Terraform Apply
         run: |
-          printenv
           cd ComputeEngine/L01
           terraform init
           terraform apply -auto-approve -input=false

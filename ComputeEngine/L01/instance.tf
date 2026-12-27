@@ -1,9 +1,5 @@
-provider "google" {
-  project = "qwiklabs-gcp-03-982094fd32d4"
-}
-
 resource "google_compute_instance" "default" {
-  project      = "qwiklabs-gcp-03-982094fd32d4"
+  project      = "qwiklabs-gcp-01-87c26afbeb3b"
   zone         = "us-west1-b"
   name         = "terraform"
   machine_type = "e2-medium"
