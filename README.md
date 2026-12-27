@@ -14,4 +14,5 @@ git push -u origin main
 
 # GH Actions Workflow
 mkdir -p .github/workflows
+mkdir ComputeEngine CloudStorage CloudSQL CloudRun CloudEngine GKE
 ```
