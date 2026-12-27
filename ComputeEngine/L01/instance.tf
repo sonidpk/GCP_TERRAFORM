@@ -5,7 +5,7 @@ resource "google_compute_instance" "default" {
   machine_type = "e2-medium"
   boot_disk {
     initialize_params {
-      image = "debian-12"
+      image = "debian-cloud/debian-12"
     }
   }
   network_interface {
